@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Quiz App",
+  "description": "An interactive educational flashcard quiz application with 3D flip animations, study progress tracking, light and dark themes, and persistent browser LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
